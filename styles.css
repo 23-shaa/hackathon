@@ -477,3 +477,278 @@ body {
     color: #777777;
     font-size: 14px;
 }
+
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 1024px) {
+
+    /* Hero */
+    .hero {
+        padding: 50px 6%;
+        gap: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(40px, 6vw, 65px);
+    }
+
+    .hero-image img {
+        position: relative;
+        height: auto;
+        width: 100%;
+        max-width: 450px;
+        bottom: auto;
+    }
+
+    /* Features */
+    .features,
+    .specs {
+        padding: 80px 6%;
+    }
+
+    .features-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Specifications */
+    .specs-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .navbar {
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-actions {
+        gap: 10px;
+    }
+
+    .buy-btn {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+
+
+    /* Hero */
+    .hero {
+        min-height: auto;
+        flex-direction: column;
+        text-align: center;
+        padding: 70px 5% 40px;
+        gap: 40px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(40px, 9vw, 60px);
+    }
+
+    .hero-description {
+        font-size: 16px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        position: relative;
+        width: 100%;
+        height: auto;
+        max-width: 350px;
+        max-height: none;
+        bottom: auto;
+    }
+
+
+    /* Features */
+    .features {
+        padding: 70px 5%;
+    }
+
+    .features-heading {
+        margin-bottom: 40px;
+    }
+
+    .features-heading h2 {
+        font-size: clamp(32px, 8vw, 45px);
+    }
+
+    .features-container {
+        grid-template-columns: 1fr;
+    }
+
+    .performance-card {
+        grid-column: auto;
+        flex-direction: column;
+        text-align: center;
+        min-height: auto;
+    }
+
+    .performance-card .feature-image {
+        width: 100%;
+    }
+
+    .performance-card .feature-image img {
+        max-height: 280px;
+    }
+
+    .camera-card,
+    .battery-card {
+        min-height: auto;
+        text-align: center;
+    }
+
+    .feature-card {
+        padding: 30px;
+    }
+
+    .feature-image img {
+        max-height: 250px;
+    }
+
+
+    /* Specifications */
+    .specs {
+        padding: 70px 5%;
+    }
+
+    .specs-heading {
+        margin-bottom: 40px;
+    }
+
+    .specs-heading h2 {
+        font-size: clamp(32px, 8vw, 45px);
+    }
+
+    .specs-container {
+        grid-template-columns: 1fr;
+    }
+
+    .spec-item {
+        padding: 30px;
+    }
+
+
+    /* CTA */
+    .cta {
+        padding: 80px 5%;
+    }
+
+    .cta-content h2 {
+        font-size: clamp(35px, 8vw, 50px);
+    }
+
+
+    /* Footer */
+    .footer {
+        padding: 40px 5% 25px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .footer-links {
+        gap: 20px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE DEVICES
+========================= */
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .theme-toggle {
+        width: 35px;
+        height: 35px;
+    }
+
+    .buy-btn {
+        padding: 9px 13px;
+    }
+
+    .hero {
+        padding-top: 50px;
+    }
+
+    .hero-label {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        width: 100%;
+        max-width: 250px;
+        text-align: center;
+    }
+
+    .feature-card h3 {
+        font-size: 26px;
+    }
+
+    .feature-card p {
+        font-size: 15px;
+    }
+
+    .spec-item h3 {
+        font-size: 24px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
